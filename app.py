@@ -38,7 +38,6 @@ st.markdown("""
 - Town and flat type trends
 """)
 
-
 st.sidebar.header("Filters")
 
 unique_towns = sorted(df["town"].dropna().unique())
